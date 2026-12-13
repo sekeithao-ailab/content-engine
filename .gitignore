@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+research/*
+!research/.gitkeep
+output/*
+!output/.gitkeep
+.DS_Store

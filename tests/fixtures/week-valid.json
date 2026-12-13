@@ -1,0 +1,519 @@
+{
+ "date": "2000-01-07",
+ "generatedAt": "2000-01-07T16:00:00Z",
+ "briefMarkdown": "# TEST FIXTURE brief",
+ "briefDocUrl": "https://example.com/brief",
+ "rules": {},
+ "topics": [
+  {
+   "id": "t1",
+   "title": "TEST FIXTURE \u2014 topic 1",
+   "thumbnail": "Fixture thumbnail idea",
+   "pillar": "Explain the Idea",
+   "method": "contrarian",
+   "decision": "Whether this is worth doing",
+   "resource": "Fixture free guide",
+   "whyNow": "Fixture reason",
+   "sources": [
+    {
+     "title": "TEST FIXTURE source 1",
+     "url": "https://example.com/source/1",
+     "why": "fixture"
+    }
+   ],
+   "modeledOn": {
+    "title": "Fixture breakout",
+    "channel": "Fixture Channel",
+    "url": "https://example.com/breakout",
+    "multiple": 4.2
+   },
+   "upToSpeed": {
+    "whatItIs": "Fixture summary.",
+    "howItWorks": "Fixture paragraph.",
+    "keyTerms": [
+     {
+      "term": "Agent",
+      "definition": "Fixture definition."
+     }
+    ],
+    "stack": [
+     {
+      "name": "Fixture Tool",
+      "role": "does X",
+      "mattersMost": true,
+      "note": ""
+     }
+    ],
+    "references": {
+     "docs": [
+      {
+       "title": "TEST FIXTURE doc 1",
+       "url": "https://example.com/doc/1",
+       "why": "fixture"
+      }
+     ],
+     "articles": [
+      {
+       "title": "TEST FIXTURE article 1",
+       "url": "https://example.com/article/1",
+       "why": "fixture"
+      }
+     ],
+     "videos": [
+      {
+       "title": "TEST FIXTURE video 0",
+       "url": "https://example.com/video/0",
+       "why": "fixture",
+       "channel": "Fixture Channel",
+       "length": "12:00",
+       "timestamp": "3:10"
+      },
+      {
+       "title": "TEST FIXTURE video 1",
+       "url": "https://example.com/video/1",
+       "why": "fixture",
+       "channel": "Fixture Channel",
+       "length": "12:00",
+       "timestamp": "3:10"
+      }
+     ]
+    },
+    "learningPath": [
+     {
+      "minutes": 15,
+      "step": "Read doc 1"
+     },
+     {
+      "minutes": 20,
+      "step": "Watch video 1"
+     }
+    ],
+    "tryIt": {
+     "goal": "Fixture goal",
+     "steps": [
+      "Step one",
+      "Step two"
+     ]
+    },
+    "whereItBreaks": [
+     "Fixture limit"
+    ],
+    "ownersAsk": [
+     {
+      "q": "Fixture question?",
+      "a": "Fixture answer."
+     }
+    ],
+    "gaps": ""
+   }
+  },
+  {
+   "id": "t2",
+   "title": "TEST FIXTURE \u2014 topic 2",
+   "thumbnail": "Fixture thumbnail idea",
+   "pillar": "Show the Work",
+   "method": "review",
+   "decision": "Whether this is worth doing",
+   "resource": "Fixture free guide",
+   "whyNow": "Fixture reason",
+   "sources": [
+    {
+     "title": "TEST FIXTURE source 1",
+     "url": "https://example.com/source/1",
+     "why": "fixture"
+    }
+   ],
+   "modeledOn": {
+    "title": "Fixture breakout",
+    "channel": "Fixture Channel",
+    "url": "https://example.com/breakout",
+    "multiple": 4.2
+   },
+   "upToSpeed": {
+    "whatItIs": "Fixture summary.",
+    "howItWorks": "Fixture paragraph.",
+    "keyTerms": [
+     {
+      "term": "Agent",
+      "definition": "Fixture definition."
+     }
+    ],
+    "stack": [
+     {
+      "name": "Fixture Tool",
+      "role": "does X",
+      "mattersMost": true,
+      "note": ""
+     }
+    ],
+    "references": {
+     "docs": [
+      {
+       "title": "TEST FIXTURE doc 1",
+       "url": "https://example.com/doc/1",
+       "why": "fixture"
+      }
+     ],
+     "articles": [
+      {
+       "title": "TEST FIXTURE article 1",
+       "url": "https://example.com/article/1",
+       "why": "fixture"
+      }
+     ],
+     "videos": [
+      {
+       "title": "TEST FIXTURE video 0",
+       "url": "https://example.com/video/0",
+       "why": "fixture",
+       "channel": "Fixture Channel",
+       "length": "12:00",
+       "timestamp": "3:10"
+      },
+      {
+       "title": "TEST FIXTURE video 1",
+       "url": "https://example.com/video/1",
+       "why": "fixture",
+       "channel": "Fixture Channel",
+       "length": "12:00",
+       "timestamp": "3:10"
+      }
+     ]
+    },
+    "learningPath": [
+     {
+      "minutes": 15,
+      "step": "Read doc 1"
+     },
+     {
+      "minutes": 20,
+      "step": "Watch video 1"
+     }
+    ],
+    "tryIt": {
+     "goal": "Fixture goal",
+     "steps": [
+      "Step one",
+      "Step two"
+     ]
+    },
+    "whereItBreaks": [
+     "Fixture limit"
+    ],
+    "ownersAsk": [
+     {
+      "q": "Fixture question?",
+      "a": "Fixture answer."
+     }
+    ],
+    "gaps": ""
+   }
+  },
+  {
+   "id": "t3",
+   "title": "TEST FIXTURE \u2014 topic 3",
+   "thumbnail": "Fixture thumbnail idea",
+   "pillar": "Make the Decision",
+   "method": "contrarian",
+   "decision": "Whether this is worth doing",
+   "resource": "Fixture free guide",
+   "whyNow": "Fixture reason",
+   "sources": [
+    {
+     "title": "TEST FIXTURE source 1",
+     "url": "https://example.com/source/1",
+     "why": "fixture"
+    }
+   ],
+   "modeledOn": {
+    "title": "Fixture breakout",
+    "channel": "Fixture Channel",
+    "url": "https://example.com/breakout",
+    "multiple": 4.2
+   },
+   "upToSpeed": {
+    "whatItIs": "Fixture summary.",
+    "howItWorks": "Fixture paragraph.",
+    "keyTerms": [
+     {
+      "term": "Agent",
+      "definition": "Fixture definition."
+     }
+    ],
+    "stack": [
+     {
+      "name": "Fixture Tool",
+      "role": "does X",
+      "mattersMost": true,
+      "note": ""
+     }
+    ],
+    "references": {
+     "docs": [
+      {
+       "title": "TEST FIXTURE doc 1",
+       "url": "https://example.com/doc/1",
+       "why": "fixture"
+      }
+     ],
+     "articles": [
+      {
+       "title": "TEST FIXTURE article 1",
+       "url": "https://example.com/article/1",
+       "why": "fixture"
+      }
+     ],
+     "videos": [
+      {
+       "title": "TEST FIXTURE video 0",
+       "url": "https://example.com/video/0",
+       "why": "fixture",
+       "channel": "Fixture Channel",
+       "length": "12:00",
+       "timestamp": "3:10"
+      },
+      {
+       "title": "TEST FIXTURE video 1",
+       "url": "https://example.com/video/1",
+       "why": "fixture",
+       "channel": "Fixture Channel",
+       "length": "12:00",
+       "timestamp": "3:10"
+      }
+     ]
+    },
+    "learningPath": [
+     {
+      "minutes": 15,
+      "step": "Read doc 1"
+     },
+     {
+      "minutes": 20,
+      "step": "Watch video 1"
+     }
+    ],
+    "tryIt": {
+     "goal": "Fixture goal",
+     "steps": [
+      "Step one",
+      "Step two"
+     ]
+    },
+    "whereItBreaks": [
+     "Fixture limit"
+    ],
+    "ownersAsk": [
+     {
+      "q": "Fixture question?",
+      "a": "Fixture answer."
+     }
+    ],
+    "gaps": ""
+   }
+  },
+  {
+   "id": "t4",
+   "title": "TEST FIXTURE \u2014 topic 4",
+   "thumbnail": "Fixture thumbnail idea",
+   "pillar": "Run the Business",
+   "method": "review",
+   "decision": "Whether this is worth doing",
+   "resource": "Fixture free guide",
+   "whyNow": "Fixture reason",
+   "sources": [
+    {
+     "title": "TEST FIXTURE source 1",
+     "url": "https://example.com/source/1",
+     "why": "fixture"
+    }
+   ],
+   "modeledOn": {
+    "title": "Fixture breakout",
+    "channel": "Fixture Channel",
+    "url": "https://example.com/breakout",
+    "multiple": 4.2
+   },
+   "upToSpeed": {
+    "whatItIs": "Fixture summary.",
+    "howItWorks": "Fixture paragraph.",
+    "keyTerms": [
+     {
+      "term": "Agent",
+      "definition": "Fixture definition."
+     }
+    ],
+    "stack": [
+     {
+      "name": "Fixture Tool",
+      "role": "does X",
+      "mattersMost": true,
+      "note": ""
+     }
+    ],
+    "references": {
+     "docs": [
+      {
+       "title": "TEST FIXTURE doc 1",
+       "url": "https://example.com/doc/1",
+       "why": "fixture"
+      }
+     ],
+     "articles": [
+      {
+       "title": "TEST FIXTURE article 1",
+       "url": "https://example.com/article/1",
+       "why": "fixture"
+      }
+     ],
+     "videos": [
+      {
+       "title": "TEST FIXTURE video 0",
+       "url": "https://example.com/video/0",
+       "why": "fixture",
+       "channel": "Fixture Channel",
+       "length": "12:00",
+       "timestamp": "3:10"
+      },
+      {
+       "title": "TEST FIXTURE video 1",
+       "url": "https://example.com/video/1",
+       "why": "fixture",
+       "channel": "Fixture Channel",
+       "length": "12:00",
+       "timestamp": "3:10"
+      }
+     ]
+    },
+    "learningPath": [
+     {
+      "minutes": 15,
+      "step": "Read doc 1"
+     },
+     {
+      "minutes": 20,
+      "step": "Watch video 1"
+     }
+    ],
+    "tryIt": {
+     "goal": "Fixture goal",
+     "steps": [
+      "Step one",
+      "Step two"
+     ]
+    },
+    "whereItBreaks": [
+     "Fixture limit"
+    ],
+    "ownersAsk": [
+     {
+      "q": "Fixture question?",
+      "a": "Fixture answer."
+     }
+    ],
+    "gaps": ""
+   }
+  },
+  {
+   "id": "t5",
+   "title": "TEST FIXTURE \u2014 topic 5",
+   "thumbnail": "Fixture thumbnail idea",
+   "pillar": "Show the Work",
+   "method": "contrarian",
+   "decision": "Whether this is worth doing",
+   "resource": "Fixture free guide",
+   "whyNow": "Fixture reason",
+   "sources": [
+    {
+     "title": "TEST FIXTURE source 1",
+     "url": "https://example.com/source/1",
+     "why": "fixture"
+    }
+   ],
+   "modeledOn": {
+    "title": "Fixture breakout",
+    "channel": "Fixture Channel",
+    "url": "https://example.com/breakout",
+    "multiple": 4.2
+   },
+   "upToSpeed": {
+    "whatItIs": "Fixture summary.",
+    "howItWorks": "Fixture paragraph.",
+    "keyTerms": [
+     {
+      "term": "Agent",
+      "definition": "Fixture definition."
+     }
+    ],
+    "stack": [
+     {
+      "name": "Fixture Tool",
+      "role": "does X",
+      "mattersMost": true,
+      "note": ""
+     }
+    ],
+    "references": {
+     "docs": [
+      {
+       "title": "TEST FIXTURE doc 1",
+       "url": "https://example.com/doc/1",
+       "why": "fixture"
+      }
+     ],
+     "articles": [
+      {
+       "title": "TEST FIXTURE article 1",
+       "url": "https://example.com/article/1",
+       "why": "fixture"
+      }
+     ],
+     "videos": [
+      {
+       "title": "TEST FIXTURE video 0",
+       "url": "https://example.com/video/0",
+       "why": "fixture",
+       "channel": "Fixture Channel",
+       "length": "12:00",
+       "timestamp": "3:10"
+      },
+      {
+       "title": "TEST FIXTURE video 1",
+       "url": "https://example.com/video/1",
+       "why": "fixture",
+       "channel": "Fixture Channel",
+       "length": "12:00",
+       "timestamp": "3:10"
+      }
+     ]
+    },
+    "learningPath": [
+     {
+      "minutes": 15,
+      "step": "Read doc 1"
+     },
+     {
+      "minutes": 20,
+      "step": "Watch video 1"
+     }
+    ],
+    "tryIt": {
+     "goal": "Fixture goal",
+     "steps": [
+      "Step one",
+      "Step two"
+     ]
+    },
+    "whereItBreaks": [
+     "Fixture limit"
+    ],
+    "ownersAsk": [
+     {
+      "q": "Fixture question?",
+      "a": "Fixture answer."
+     }
+    ],
+    "gaps": ""
+   }
+  }
+ ]
+}

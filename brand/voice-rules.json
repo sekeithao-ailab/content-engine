@@ -1,0 +1,50 @@
+{
+ "approved_phrases": [
+  "humans lead. ai leverages."
+ ],
+ "checks": [
+  {
+   "label": "BANNED WORDS",
+   "use_approved": true,
+   "needles": [
+    "revolutionary",
+    "unlock",
+    "skyrocket",
+    "game-changing",
+    "cutting-edge",
+    "paradigm",
+    "synergy",
+    "transform",
+    "disrupt",
+    "crush it",
+    "leverage"
+   ],
+   "why": "hype words are banned; see brand/voice.md"
+  },
+  {
+   "label": "RETIRED LINE",
+   "needles": [
+    "example retired tagline",
+    "the old newsletter name"
+   ],
+   "why": "retired positioning; replace these needles with your own retired lines"
+  },
+  {
+   "label": "UNANNOUNCED PRODUCT",
+   "needles": [
+    "example unreleased product"
+   ],
+   "why": "nothing is named publicly until someone can buy it"
+  }
+ ],
+ "pricing_regex": "\\$\\s?\\d[\\d,]*",
+ "pricing_why": "the brand's own prices stay private; market figures (\"a $100K/month company\") are fine",
+ "pricing_offer_terms": [
+  "example offer name",
+  "my price",
+  "my pricing",
+  "i charge",
+  "we charge",
+  "my rate"
+ ]
+}

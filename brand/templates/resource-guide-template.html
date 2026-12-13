@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{EPISODE_TITLE}}: Resource Guide</title>
+<style>
+  body { font: 17px/1.6 system-ui, sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; color: #1a1a1a; }
+  h1 { font-size: 2rem; line-height: 1.2; }
+  h2 { margin-top: 2.5rem; border-top: 1px solid #ccc; padding-top: 1.25rem; }
+  pre { background: #f4f4f2; padding: 1rem; white-space: pre-wrap; }
+  .mistake { border-left: 4px solid #1a1a1a; padding-left: 1rem; }
+</style>
+</head>
+<body>
+  <h1>{{EPISODE_TITLE}}</h1>
+  <p>{{ONE_LINE_SUMMARY}}</p>
+
+  <h2>Checklist</h2>
+  <ol>
+    <li>{{STEP}}</li>
+  </ol>
+
+  <h2>Prompts and templates</h2>
+  <pre>{{PROMPT_OR_TEMPLATE}}</pre>
+
+  <h2>The one mistake to avoid</h2>
+  <p class="mistake">{{MISTAKE}}</p>
+
+  <h2>Next step</h2>
+  <p>{{FREE_RESOURCE_AND_LINK}}</p>
+</body>
+</html>

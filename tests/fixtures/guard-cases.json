@@ -1,0 +1,54 @@
+[
+ {
+  "text": "Humans lead. AI leverages.",
+  "labels": []
+ },
+ {
+  "text": "A plain sentence about answering customers faster.",
+  "labels": []
+ },
+ {
+  "text": "This will transform your business.",
+  "labels": [
+   "BANNED WORDS"
+  ]
+ },
+ {
+  "text": "Use AI to leverage your team.",
+  "labels": [
+   "BANNED WORDS"
+  ]
+ },
+ {
+  "text": "Bring back the example retired tagline.",
+  "labels": [
+   "RETIRED LINE"
+  ]
+ },
+ {
+  "text": "Join the Example Unreleased Product waitlist.",
+  "labels": [
+   "UNANNOUNCED PRODUCT"
+  ]
+ },
+ {
+  "text": "What a $100K/month company should do with AI.",
+  "labels": []
+ },
+ {
+  "text": "I charge $5,000 for the build.",
+  "labels": [
+   "PRICING LEAK"
+  ]
+ },
+ {
+  "text": "The Example Offer Name is $2,000.",
+  "labels": [
+   "PRICING LEAK"
+  ]
+ },
+ {
+  "text": "Companies at $1M+ run three agents. The Example Offer Name trains your team.",
+  "labels": []
+ }
+]
